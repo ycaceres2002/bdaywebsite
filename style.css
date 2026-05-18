@@ -29,6 +29,11 @@ body {
   display: block;
 }
 
+#openEnvelope {
+  width: 700px;
+  max-width: 90vw;
+}
+
 .stamp {
   position: absolute;
   width: 90px;
