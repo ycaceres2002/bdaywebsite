@@ -1,10 +1,52 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Happy Birthday Selby!</title>
-  </head>
+<head>
+  <title>Happy Birthday Selby!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  <body>
-    <h1>Happy Birthday</h1>
-  </body>
+<body>
+
+  <main class="birthday-card">
+
+    <div class="envelope-area">
+
+      <img 
+        id="closedEnvelope"
+        class="envelope"
+        src="images/closedletter.png"
+        alt="Closed birthday envelope"
+      >
+
+      <img 
+        id="openEnvelope"
+        class="envelope hidden"
+        src="images/openletter.png"
+        alt="Open birthday letter"
+      >
+
+      <img 
+        id="waxStamp"
+        class="stamp"
+        src="images/beewaxstamp.png"
+        alt="Click to open letter"
+      >
+
+    </div>
+
+    <p id="clickText" class="click-text">
+      click stamp to open
+    </p>
+
+    <div id="birthdayMessage" class="message hidden">
+      <h1>Happy Birthday Selby!</h1>
+      <p>
+        I hope your day is filled with laughter, love, and everything that makes you happiest.
+      </p>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
