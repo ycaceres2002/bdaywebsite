@@ -19,7 +19,7 @@ body {
 
 .envelope-area {
   position: relative;
-  width: 1000px;
+  width: 700px;
   max-width: 90vw;
   margin: 0 auto;
 }
@@ -30,7 +30,7 @@ body {
 }
 
 #openEnvelope {
-  width: 700px;
+  width: 100%;
   max-width: 90vw;
 }
 
